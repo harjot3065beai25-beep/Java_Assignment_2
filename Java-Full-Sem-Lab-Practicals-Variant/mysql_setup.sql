@@ -4,11 +4,11 @@
 CREATE DATABASE IF NOT EXISTS java_lab_db;
 
 CREATE USER IF NOT EXISTS 'java_jdbc'@'localhost'
-IDENTIFIED BY 'Java@12345';
+IDENTIFIED BY 'Javaxxxxxx';
 
 -- Ensures the account uses the password you selected above, including if it already existed.
 ALTER USER 'java_jdbc'@'localhost'
-IDENTIFIED BY 'Java@12345';
+IDENTIFIED BY 'Javaxxxxxx';
 
 GRANT ALL PRIVILEGES ON java_lab_db.* TO 'java_jdbc'@'localhost';
 FLUSH PRIVILEGES;
